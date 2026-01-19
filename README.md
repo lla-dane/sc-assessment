@@ -1,3 +1,6 @@
+Video explanation of the implementation
+https://www.loom.com/share/893bb1afa32e4bec81a05c38db553b6d
+
 # Tech interview smart contracts coding problem
 
 This is a Solidity coding problem for tech interviews. It is designed to take **no more than a few hours**.
